@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PetCare GT</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f4f7f6;
+    display:flex;
+}
+
+/* MENÚ LATERAL */
+
+.sidebar{
+    width:220px;
+    height:100vh;
+    background:#1b5e20;
+    color:white;
+    position:fixed;
+    padding-top:30px;
+}
+
+.sidebar h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px 25px;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#2e7d32;
+}
+
+/* CONTENIDO */
+
+.main{
+    margin-left:220px;
+    width:100%;
+}
+
+.hero{
+    background:#43a047;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.hero h1{
+    margin-bottom:10px;
+}
+
+.section{
+    padding:40px;
+}
+
+.section h2{
+    color:#1b5e20;
+    margin-bottom:15px;
+}
+
+/* DOS COLUMNAS */
+
+.columnas{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+/* TARJETAS */
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#1b5e20;
+}
+
+/* PRODUCTOS */
+
+.productos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+/* PERFIL */
+
+.perfil{
+    text-align:center;
+}
+
+.perfil img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>PetCare GT</h2>
+
+    <a href="#inicio">🏠 Inicio</a>
+    <a href="#servicios">🐾 Servicios</a>
+    <a href="#acerca">👤 Acerca de</a>
+    <a href="#contacto">📞 Contacto</a>
+
+</div>
+
+<div class="main">
+
+    <section class="hero" id="inicio">
+
+        <h1>Bienvenido a PetCare GT</h1>
+
+        <p>
+            Todo para el cuidado y bienestar de tus mascotas.
+        </p>
+
+    </section>
+
+    <section class="section">
+
+        <div class="columnas">
+
+            <div class="card">
+
+                <h2>Misión</h2>
+
+                <p>
+                    Ofrecer productos y servicios de calidad
+                    para mejorar la vida de las mascotas y
+                    brindar confianza a sus dueños.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Visión</h2>
+
+                <p>
+                    Ser una empresa líder en Guatemala
+                    especializada en el cuidado integral
+                    de mascotas.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section" id="servicios">
+
+        <h2>Servicios y Productos</h2>
+
+        <div class="productos">
+
+            <div class="card">
+                <h3>🐶 Alimento Premium</h3>
+                <p>Nutrición especializada para perros y gatos.</p>
+            </div>
+
+            <div class="card">
+                <h3>🛁 Grooming</h3>
+                <p>Baño, corte y limpieza profesional.</p>
+            </div>
+
+            <div class="card">
+                <h3>🎾 Juguetes</h3>
+                <p>Accesorios para diversión y entretenimiento.</p>
+            </div>
+
+            <div class="card">
+                <h3>💊 Cuidado Preventivo</h3>
+                <p>Productos para la salud y bienestar.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <div class="card">
+
+            <h2>Promociones</h2>
+
+            <ul>
+                <li>15% de descuento en alimento premium.</li>
+                <li>Baño gratis en compras mayores a Q250.</li>
+                <li>Promociones especiales para clientes frecuentes.</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <section class="section" id="acerca">
+
+        <div class="card perfil">
+
+            <img src="foto.jpg" alt="Fotografía">
+
+            <h2>Ronald Alfonzo Castillo Gil</h2>
+
+            <p><strong>Carné:</strong> 31902619695</p>
+
+            <p><strong>Correo:</strong> rcastillog9@miumg.edu.gt</p>
+
+            <br>
+
+            <p>
+                
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="section" id="contacto">
+
+        <div class="card">
+
+            <h2>Contacto</h2>
+
+            <p><strong>Teléfono:</strong> +502 6578-8978</p>
+
+            <p><strong>Correo:</strong> contacto@petcaregt.com</p>
+
+            <p><strong>Dirección:</strong> Ciudad de Guatemala</p>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>© 2026 PetCare GT</p>
+
+        <br>
+
+        <a href="https://facebook.com">Facebook</a>
+        <a href="https://instagram.com">Instagram</a>
+        <a href="https://tiktok.com">TikTok</a>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
